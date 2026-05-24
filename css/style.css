@@ -245,7 +245,7 @@ img {
 .profile-grid {
     padding: 26px 40px 18px;
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 28px;
 }
 
@@ -276,7 +276,9 @@ img {
 .content-grid,
 .process-grid,
 .about-layout,
-.contact-layout {
+.contact-layout,
+.career-layout,
+.job-grid {
     padding: 26px 40px 22px;
 }
 
@@ -406,6 +408,147 @@ img {
     align-items: start;
     padding-top: 8px;
     padding-bottom: 36px;
+}
+
+.career-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(320px, 0.9fr);
+    gap: 22px;
+    align-items: start;
+    padding-top: 8px;
+    padding-bottom: 36px;
+}
+
+.job-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    padding-top: 0;
+}
+
+.job-card,
+.application-panel,
+.career-highlight {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: #fff;
+}
+
+.job-card {
+    padding: 24px;
+    display: grid;
+    gap: 16px;
+}
+
+.job-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.job-meta span,
+.career-highlight span {
+    display: inline-flex;
+    align-items: center;
+    min-height: 34px;
+    padding: 0 12px;
+    border-radius: 999px;
+    background: #edf6ff;
+    color: var(--blue-dark);
+    font-size: 0.92rem;
+    font-weight: 700;
+}
+
+.job-card h2,
+.application-panel h2,
+.career-highlight h2 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.55rem;
+    line-height: 1.2;
+    font-weight: 600;
+}
+
+.job-list {
+    margin-left: 18px;
+    color: var(--muted);
+}
+
+.job-list li + li {
+    margin-top: 8px;
+}
+
+.job-card .btn-link {
+    min-height: auto;
+}
+
+.career-sidebar {
+    display: grid;
+    gap: 18px;
+    position: sticky;
+    top: 24px;
+}
+
+.career-highlight,
+.application-panel {
+    padding: 24px;
+}
+
+.career-highlight p + p,
+.application-panel p + p {
+    margin-top: 10px;
+}
+
+.application-panel {
+    background: var(--soft);
+}
+
+.email-apply-card {
+    margin-top: 20px;
+    padding: 20px 22px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: #fff;
+}
+
+.email-label {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+}
+
+.email-address {
+    display: inline-block;
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(1.2rem, 2vw, 1.5rem);
+    font-weight: 600;
+    color: var(--blue-dark);
+    word-break: break-word;
+}
+
+.apply-instructions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.instruction-card {
+    padding: 20px 22px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: #fff;
+}
+
+.instruction-card h3 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.field-note {
+    color: var(--muted);
+    font-size: 0.95rem;
 }
 
 .contact-card-large {

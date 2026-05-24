@@ -5,7 +5,10 @@
     .content-grid,
     .profile-grid,
     .about-layout,
-    .contact-layout {
+    .contact-layout,
+    .career-layout,
+    .job-grid,
+    .apply-instructions {
         grid-template-columns: 1fr 1fr;
     }
 
@@ -29,7 +32,10 @@
     .content-grid,
     .profile-grid,
     .about-layout,
-    .contact-layout {
+    .contact-layout,
+    .career-layout,
+    .job-grid,
+    .apply-instructions {
         grid-template-columns: 1fr;
         flex-direction: column;
         align-items: flex-start;
@@ -78,7 +84,9 @@
     .process-grid,
     .profile-grid,
     .about-layout,
-    .contact-layout {
+    .contact-layout,
+    .career-layout,
+    .job-grid {
         padding-left: 20px;
         padding-right: 20px;
     }
@@ -97,6 +105,10 @@
     }
 
     .contact-sidebar {
+        position: static;
+    }
+
+    .career-sidebar {
         position: static;
     }
 }
