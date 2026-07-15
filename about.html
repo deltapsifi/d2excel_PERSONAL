@@ -3,10 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src 'self'; frame-src https://www.google.com; form-action 'self' https://accounts.google.com https://appleid.apple.com; frame-ancestors 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="description" content="About D2EXCEL and our mission to support students and counselors.">
     <title>About Us | D2EXCEL</title>
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/responsive.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
@@ -58,11 +59,11 @@
                 <aside class="contact-sidebar">
                     <h2>Contact Us</h2>
                     <p>Reach out to D2EXCEL for student counseling, academic planning, and guidance support.</p>
-                    <a class="sidebar-link map-link" href="https://www.google.com/maps/search/?api=1&query=300+Jamie+Ct+San+Ramon+CA+94582" target="_blank" rel="noreferrer">Open in Google Maps</a>
+                    <a class="sidebar-link map-link" href="https://www.google.com/maps/search/?api=1&query=6101+Bollinger+Canyon+Road+San+Ramon+CA+94583" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
                     <a class="sidebar-link" href="tel:+19256780071">Call: +1 (925) 678-0071</a>
                     <div class="sidebar-note">
                         <p>Location:</p>
-                        <p>300 Jamie Ct<br>San Ramon, CA 94582<br>USA</p>
+                        <p>6101 Bollinger Canyon Road<br>San Ramon, CA 94583<br>USA</p>
                     </div>
                 </aside>
             </section>
@@ -70,6 +71,7 @@
     </main>
 
     <div id="footer"></div>
+    <script src="js/auth.js"></script>
     <script src="js/main.js"></script>
 </body>
 </html>

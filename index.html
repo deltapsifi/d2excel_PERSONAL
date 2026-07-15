@@ -3,10 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src 'self'; frame-src https://www.google.com; form-action 'self' https://accounts.google.com https://appleid.apple.com; frame-ancestors 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="description" content="D2EXCEL connects students and counselors through practical guidance, admissions support, and career planning.">
     <title>D2EXCEL | Desire to Excel</title>
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/responsive.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
@@ -15,23 +16,17 @@
     <div id="navbar"></div>
 
     <main>
-        <section class="hero-simple">
-            <div class="container">
-                <div class="hero-panel">
-                    <div class="hero-copy">
-                        <span class="eyebrow">Student Guidance Platform</span>
-                        <h1>Helping students choose better academic and career directions.</h1>
-                        <p>D2EXCEL brings students, parents, and counselors together for trusted guidance, admissions planning, and long-term career support.</p>
-                        <div class="hero-actions">
-                            <a class="btn-primary" href="contact.html">Book Guidance</a>
-                            <a class="btn-link" href="#profile">Explore Services</a>
-                        </div>
-                    </div>
-                    <div class="hero-visual">
-                        <img src="assets/images/hero.png" alt="Students and counselors discussing future plans">
-                    </div>
+        <section class="hero-fullscreen">
+            <div class="hero-content">
+                <span class="eyebrow">AI-Powered Student Success Platform</span>
+                <h1>Helping students choose better academic and career directions.</h1>
+                <p>D2EXCEL brings students, parents, and counselors together for trusted guidance, admissions planning, and long-term career support.</p>
+                <div class="hero-actions">
+                    <a class="btn-primary" href="contact.html">Book Guidance</a>
+                    <a class="btn-link" href="#profile">Explore Services</a>
                 </div>
             </div>
+            <a class="scroll-cue" href="#profile" aria-label="Scroll to content">Scroll &#8595;</a>
         </section>
 
         <section class="section-block" id="profile">
@@ -127,6 +122,7 @@
 
     <div id="footer"></div>
 
+    <script src="js/auth.js"></script>
     <script src="js/main.js"></script>
 </body>
 </html>

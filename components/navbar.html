@@ -1,28 +1,145 @@
-<div class="topbar">
-    <div class="container topbar-inner">
-        <span>300 Jamie Ct, San Ramon, CA 94582, USA</span>
-        <div class="topbar-links">
-            <a href="tel:+19256780071">+1 (925) 678-0071</a>
-        </div>
-    </div>
-</div>
-
-<header class="header">
-    <div class="container nav-container">
-        <a class="brand" href="index.html" aria-label="D2EXCEL home">
+<header class="navbar" role="banner">
+    <div class="navbar-inner">
+        <!-- <a class="brand" href="index.html" aria-label="D2EXCEL home">
             <img class="brand-logo" src="assets/images/d2excel-logo.png" alt="D2EXCEL logo">
-        </a>
+        </a> -->
+        <img class="logo" src="assets/images/d2excel-logo.png" alt="D2EXCEL logo">
 
-        <button class="menu-toggle" type="button" aria-label="Open navigation">Menu</button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+            <span></span><span></span><span></span>
+        </button>
 
-        <nav class="nav">
+        <nav class="nav" id="primary-nav" aria-label="Primary">
             <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="services.html">Services</a></li>
-                <li><a href="careers.html">Careers</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
+                <li class="nav-item">
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item has-dropdown">
+                    <a href="#" aria-haspopup="true" aria-expanded="false">Students <span class="caret" aria-hidden="true"></span></a>
+                    <div class="dropdown" role="menu" data-accent="blue">
+                        <span class="dd-label">Student Portal</span>
+                        <button type="button" role="menuitem" class="dd-item" data-auth-open="register" data-audience="Student"><span class="dot"></span>Register</button>
+                        <button type="button" role="menuitem" class="dd-item" data-auth-open="login" data-audience="Student"><span class="dot"></span>Login</button>
+                        <a role="menuitem" class="dd-item" href="#resources"><span class="dot"></span>Resources</a>
+                        <a role="menuitem" class="dd-item" href="#fun"><span class="dot"></span>Fun</a>
+                        <a role="menuitem" class="dd-item" href="#counselor-match"><span class="dot"></span>Counselor Match</a>
+                    </div>
+                </li>
+
+                <li class="nav-item has-dropdown">
+                    <a href="#" aria-haspopup="true" aria-expanded="false">Counselors <span class="caret" aria-hidden="true"></span></a>
+                    <div class="dropdown" role="menu" data-accent="red">
+                        <span class="dd-label">Counselor Portal</span>
+                        <button type="button" role="menuitem" class="dd-item" data-auth-open="register" data-audience="Counselor"><span class="dot"></span>Register</button>
+                        <button type="button" role="menuitem" class="dd-item" data-auth-open="login" data-audience="Counselor"><span class="dot"></span>Login</button>
+                        <a role="menuitem" class="dd-item" href="services.html"><span class="dot"></span>Services</a>
+                        <a role="menuitem" class="dd-item" href="#payment"><span class="dot"></span>Payment</a>
+                    </div>
+                </li>
+
+                <li class="nav-item has-dropdown">
+                    <a href="#" aria-haspopup="true" aria-expanded="false">Parents <span class="caret" aria-hidden="true"></span></a>
+                    <div class="dropdown" role="menu" data-accent="blue">
+                        <span class="dd-label">Parent Portal</span>
+                        <button type="button" role="menuitem" class="dd-item" data-auth-open="register" data-audience="Parent"><span class="dot"></span>Register</button>
+                        <button type="button" role="menuitem" class="dd-item" data-auth-open="login" data-audience="Parent"><span class="dot"></span>Login</button>
+                        <a role="menuitem" class="dd-item" href="#resources"><span class="dot"></span>Resources</a>
+                        <a role="menuitem" class="dd-item" href="#counselor-match"><span class="dot"></span>Counselor Match</a>
+                    </div>
+                </li>
+
+                <li class="nav-item has-dropdown">
+                    <a href="#" aria-haspopup="true" aria-expanded="false">Schools <span class="caret" aria-hidden="true"></span></a>
+                    <div class="dropdown" role="menu" data-accent="red">
+                        <span class="dd-label">School Portal</span>
+                        <button type="button" role="menuitem" class="dd-item" data-auth-open="register" data-audience="School"><span class="dot"></span>Register</button>
+                        <button type="button" role="menuitem" class="dd-item" data-auth-open="login" data-audience="School"><span class="dot"></span>Login</button>
+                        <a role="menuitem" class="dd-item" href="#resources"><span class="dot"></span>Resources</a>
+                    </div>
+                </li>
             </ul>
         </nav>
     </div>
 </header>
+
+<!-- ============ AUTH MODAL (loaded site-wide) ============ -->
+<div class="auth-overlay" id="auth-overlay" hidden>
+    <div class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title" tabindex="-1">
+        <button type="button" class="auth-close" data-auth-close aria-label="Close">&times;</button>
+
+        <div class="auth-tabs" role="tablist">
+            <button type="button" class="auth-tab is-active" data-auth-tab="login" role="tab" aria-selected="true">Login</button>
+            <button type="button" class="auth-tab" data-auth-tab="register" role="tab" aria-selected="false">Register</button>
+        </div>
+
+        <h2 id="auth-title" class="auth-title">Welcome back</h2>
+        <p class="auth-lead" id="auth-lead">Sign in to your D2EXCEL account.</p>
+
+        <div class="sso-buttons">
+            <button type="button" class="sso-btn" data-oauth="google">
+                <span class="sso-icon" aria-hidden="true">G</span> Continue with Google
+            </button>
+            <button type="button" class="sso-btn sso-apple" data-oauth="apple">
+                <span class="sso-icon" aria-hidden="true">&#63743;</span> Continue with Apple
+            </button>
+        </div>
+
+        <div class="auth-divider"><span>or use your email</span></div>
+
+        <form class="auth-form" id="login-form" novalidate autocomplete="on">
+            <div class="field">
+                <label for="login-email">Email</label>
+                <input type="email" id="login-email" name="email" autocomplete="username"
+                       required maxlength="254" inputmode="email" placeholder="you@example.com">
+                <small class="field-error" data-error-for="login-email"></small>
+            </div>
+            <div class="field">
+                <label for="login-password">Password</label>
+                <input type="password" id="login-password" name="password" autocomplete="current-password"
+                       required minlength="8" maxlength="128" placeholder="Your password">
+                <small class="field-error" data-error-for="login-password"></small>
+            </div>
+            <div class="field-row">
+                <label class="checkbox"><input type="checkbox" name="remember"> Remember me</label>
+                <a class="link-muted" href="#" data-auth-forgot>Forgot password?</a>
+            </div>
+            <button type="submit" class="btn-primary btn-block">Sign in</button>
+        </form>
+
+        <form class="auth-form" id="register-form" novalidate autocomplete="on" hidden>
+            <div class="field">
+                <label for="reg-name">Full name</label>
+                <input type="text" id="reg-name" name="name" autocomplete="name"
+                       required maxlength="80" placeholder="Your name">
+                <small class="field-error" data-error-for="reg-name"></small>
+            </div>
+            <div class="field">
+                <label for="reg-email">Email</label>
+                <input type="email" id="reg-email" name="email" autocomplete="email"
+                       required maxlength="254" inputmode="email" placeholder="you@example.com">
+                <small class="field-error" data-error-for="reg-email"></small>
+            </div>
+            <div class="field">
+                <label for="reg-password">Password</label>
+                <input type="password" id="reg-password" name="password" autocomplete="new-password"
+                       required minlength="8" maxlength="128" placeholder="At least 8 characters">
+                <div class="pw-meter" aria-hidden="true"><span></span></div>
+                <small class="field-error" data-error-for="reg-password"></small>
+            </div>
+            <div class="field">
+                <label for="reg-confirm">Confirm password</label>
+                <input type="password" id="reg-confirm" name="confirm" autocomplete="new-password"
+                       required minlength="8" maxlength="128" placeholder="Re-enter password">
+                <small class="field-error" data-error-for="reg-confirm"></small>
+            </div>
+            <label class="checkbox terms">
+                <input type="checkbox" name="terms" required>
+                I agree to the Terms of Service and Privacy Policy.
+            </label>
+            <button type="submit" class="btn-primary btn-block">Create account</button>
+        </form>
+
+        <p class="auth-status" id="auth-status" role="status" aria-live="polite"></p>
+    </div>
+</div>
